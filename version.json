@@ -1,8 +1,8 @@
 {
-  "latest": "1.1.9",
-  "latestCode": 1003,
+  "latest": "1.1.12",
+  "latestCode": 1188,
   "minSupported": "0.1.700",
   "minSupportedCode": 700,
   "forceUpdate": false,
-  "updatedAt": "2026-11-27"
+  "updatedAt": "2026-12-25"
 }
